@@ -1,0 +1,11 @@
+*.iso
+*.msi
+*.zip
+*.exe
+*.vmdk
+*.ova
+*.vhd
+*.vhdx
+__MACOSX/
+.DS_Store
+Thumbs.db
